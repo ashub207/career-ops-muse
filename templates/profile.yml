@@ -1,0 +1,25 @@
+# Copy this file and fill in your real details. Works for any job role.
+name: Your Name
+email: you@example.com
+phone: +91-0000000000
+location: City, Country
+target_roles:
+- Role you want
+- Another role
+skills:
+- Skill 1
+- Skill 2
+- Skill 3
+experience_years: 0
+current_role: Student / Fresher / Current job title
+education: Your degree, college, year
+preferred_locations:
+- Remote
+- Your city
+work_mode: Remote / Hybrid / On-site
+expected_salary: Your expectation
+notice_period: Immediate / 30 days
+links:
+- https://linkedin.com/in/your-profile
+- https://github.com/your-username
+notes: Anything Muse should know when scoring jobs for you.
