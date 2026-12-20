@@ -19,7 +19,7 @@ Use Muse instead of Claude Code for career-ops job hunting.
 
 ## Rules template
 - Fresher / 0-1 year only
-- Power Platform first, then Data Analyst
+- Works for any job role - set your target roles
 - Skip Workday, PwC, Indeed, Internshala (edit as needed)
 - Expected CTC 4 LPA, immediate joining
 - Never invent answers, never pay for jobs/courses
