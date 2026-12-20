@@ -1,0 +1,28 @@
+# Personal data — never commit your real profile, CV or tracker
+profile.yml
+cv.md
+tracker.csv
+*.pdf
+*.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
+
+
+
+
+
+
+
+
+
+
+
+
